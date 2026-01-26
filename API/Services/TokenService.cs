@@ -30,7 +30,7 @@ public class TokenService(IConfiguration config) : ITokenService
             new(ClaimTypes.NameIdentifier,user.Id)
         };
 
-        //凭据（密钥，算法
+        //解密凭据（密钥，算法
         var creds = new SigningCredentials(key,SecurityAlgorithms.HmacSha512Signature);
 
         var tokenDescriptor  = new SecurityTokenDescriptor
